@@ -1,0 +1,17 @@
+# Recon output / scratch
+results.json
+*.log
+reports/
+dumps/
+/tmp/
+
+# OpenVPN configs & secrets (NEVER commit)
+*.ovpn
+*.key
+*.pem
+.env
+
+# OS / editor
+.DS_Store
+*.swp
+__pycache__/
